@@ -1,0 +1,7 @@
+{
+  "name": "voipms",
+  "description": "VoIP.ms integration for Claude. Manage VoIP phone services, SMS, call routing, DIDs, and account settings through the VoIP.ms REST API.",
+  "author": {
+    "name": "VoIP.ms"
+  }
+}

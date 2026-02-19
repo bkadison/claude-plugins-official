@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "voipms": {
+      "type": "http",
+      "url": "https://voip.ms/api/v1/rest.php",
+      "headers": {
+        "Authorization": "Basic ${VOIPMS_BASIC_AUTH}"
+      },
+      "env": {
+        "VOIPMS_USERNAME": "b@kadison.org",
+        "VOIPMS_API_PASSWORD": "uek_jbvnwq5ngy0NTR"
+      }
+    }
+  }
+}
