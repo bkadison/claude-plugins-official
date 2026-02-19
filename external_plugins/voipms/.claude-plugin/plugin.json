@@ -1,0 +1,12 @@
+{
+  "name": "voipms",
+  "description": "VoIP.ms plugin for Claude - manage phone numbers, send SMS, check balances, and interact with VoIP.ms telephony services via REST API",
+  "version": "0.1.0",
+  "author": {
+    "name": "VoIP.ms",
+    "url": "https://voip.ms"
+  },
+  "homepage": "https://voip.ms/m/apidocs.php",
+  "license": "MIT",
+  "keywords": ["voip", "sms", "telephony", "did", "phone-numbers", "calls", "cdr", "voicemail"]
+}
