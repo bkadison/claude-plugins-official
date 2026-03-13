@@ -1,0 +1,7 @@
+{
+  "hinotes": {
+    "type": "stdio",
+    "command": "npx",
+    "args": ["-y", "hidock-mcp@latest"]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "hinotes",
+  "description": "HiNotes voice transcription integration. Access meeting recordings, transcriptions, and AI-generated summaries from your HiDock device. Search notes, export transcripts, and manage your voice-to-text workflow directly from Claude Code.",
+  "author": {
+    "name": "HiDock",
+    "url": "https://www.hidock.com"
+  },
+  "homepage": "https://hinotes.hidock.com",
+  "keywords": ["hinotes", "hidock", "transcription", "voice", "meetings", "notes", "audio"]
+}

@@ -516,6 +516,13 @@
       "homepage": "https://github.com/anthropics/claude-plugins-public/tree/main/external_plugins/linear"
     },
     {
+      "name": "hinotes",
+      "description": "HiNotes voice transcription integration. Access meeting recordings, transcriptions, and AI-generated summaries from your HiDock device. Search notes, export transcripts, and manage your voice-to-text workflow directly from Claude Code.",
+      "category": "productivity",
+      "source": "./external_plugins/hinotes",
+      "homepage": "https://hinotes.hidock.com"
+    },
+    {
       "name": "Notion",
       "description": "Notion workspace integration. Search pages, create and update documents, manage databases, and access your team's knowledge base directly from Claude Code for seamless documentation workflows.",
       "category": "productivity",
