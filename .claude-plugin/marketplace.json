@@ -681,6 +681,13 @@
         "url": "https://github.com/semgrep/mcp-marketplace.git"
       },
       "homepage": "https://github.com/semgrep/mcp-marketplace.git"
+    },
+    {
+      "name": "perplexity",
+      "description": "Perplexity AI search and research integration. Perform real-time web searches, deep research, and advanced reasoning using Perplexity's Sonar models directly from Claude Code.",
+      "category": "productivity",
+      "source": "./external_plugins/perplexity",
+      "homepage": "https://docs.perplexity.ai"
     }
   ]
 }

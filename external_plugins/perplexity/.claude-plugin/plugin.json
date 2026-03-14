@@ -1,0 +1,13 @@
+{
+  "name": "perplexity",
+  "description": "Perplexity AI search and research integration. Perform real-time web searches, deep research, and advanced reasoning using Perplexity's Sonar models directly from Claude Code.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Perplexity AI",
+    "url": "https://www.perplexity.ai"
+  },
+  "homepage": "https://docs.perplexity.ai",
+  "repository": "https://github.com/perplexityai/modelcontextprotocol",
+  "license": "MIT",
+  "keywords": ["perplexity", "search", "research", "web-search", "ai", "sonar"]
+}
