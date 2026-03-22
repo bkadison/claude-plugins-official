@@ -574,6 +574,14 @@
       "homepage": "https://github.com/anthropics/claude-plugins-public/tree/main/external_plugins/firebase"
     },
     {
+      "name": "notebooklm",
+      "description": "Google NotebookLM MCP server for programmatic notebook management. Create notebooks, add URL/YouTube/Drive sources, generate AI podcasts, chat with notebooks, and download audio artifacts. Works with Pro and free-tier accounts.",
+      "category": "productivity",
+      "source": "./external_plugins/notebooklm",
+      "homepage": "https://github.com/jacob-bd/notebooklm-mcp-cli",
+      "tags": ["community-managed"]
+    },
+    {
       "name": "context7",
       "description": "Upstash Context7 MCP server for up-to-date documentation lookup. Pull version-specific documentation and code examples directly from source repositories into your LLM context.",
       "category": "development",

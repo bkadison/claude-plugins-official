@@ -1,0 +1,7 @@
+{
+  "name": "notebooklm",
+  "description": "Google NotebookLM MCP server for programmatic notebook management. Create notebooks, add URL/YouTube/Drive sources, generate AI podcasts and other studio content, chat with notebooks, and download audio/video artifacts — all directly from Claude Code.",
+  "author": {
+    "name": "jacob-bd"
+  }
+}
