@@ -1,0 +1,13 @@
+{
+  "name": "steel",
+  "description": "Steel gives Claude a real Chrome in the cloud. Read pages that block a plain fetch, fill forms, capture screenshots and PDFs, and hand the browser to a person when a login or CAPTCHA needs one.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Steel",
+    "url": "https://steel.dev"
+  },
+  "homepage": "https://docs.steel.dev",
+  "repository": "https://github.com/steel-dev/steel-mcp-server",
+  "license": "MIT",
+  "keywords": ["browser", "automation", "scraping", "web", "agents", "screenshots"]
+}

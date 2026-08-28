@@ -681,6 +681,13 @@
         "url": "https://github.com/semgrep/mcp-marketplace.git"
       },
       "homepage": "https://github.com/semgrep/mcp-marketplace.git"
+    },
+    {
+      "name": "steel",
+      "description": "Steel cloud browser for AI agents. Read pages that block a plain fetch, fill forms, capture screenshots and PDFs, and hand the browser to a person when a login or CAPTCHA needs one.",
+      "category": "development",
+      "source": "./external_plugins/steel",
+      "homepage": "https://github.com/anthropics/claude-plugins-public/tree/main/external_plugins/steel"
     }
   ]
 }
